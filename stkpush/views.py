@@ -66,7 +66,7 @@ def pay(request):
                 "PartyB": LipanaMpesaPpassword.Business_short_code,
                 "PhoneNumber": phone,
                 "CallBackURL": "https://sandbox.safaricom.co.ke/mpesa/",
-                "AccountReference": "Erick were",
+                "AccountReference": "lydia Asekon",
                 "TransactionDesc": "Web Development Charges"
             }
 
